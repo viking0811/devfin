@@ -1,0 +1,208 @@
+@import url(../../components/input/input.component.css);
+@import url(../../modules/payment/payment.component.css);
+
+.hidden {
+  display: none;
+}
+
+.health-payment form .hidden {
+  display: none;
+}
+
+.stepActive {
+  display: block;
+}
+
+.gcns__list button {
+  margin-bottom: 8px;
+  padding: 8px;
+  width: 100%;
+}
+
+.gcns__list .gcns {
+  padding-top: 8px;
+}
+
+.gcns__template {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  overflow: scroll;
+  cursor: pointer;
+}
+
+.gcns__template::-webkit-scrollbar {
+  display: none;
+}
+
+.gcns__item {
+  padding: 8px;
+  width: max-content;
+  display: flex;
+  flex-direction: row;
+  border: 2.2px solid var(--bs-white);
+  border-radius: var(--bs-border-radius);
+  -webkit-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+}
+
+.gcns__item:hover span {
+  color: var(--finlife-color);
+  -webkit-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+}
+
+.gcns__item--active {
+  color: var(--finlife-color);
+  border: 2.2px solid var(--bs-gray-500);
+}
+
+.gcns__ten {
+  padding: 3px 6px;
+}
+
+.client-infomation {
+  display: block;
+  font-weight: 500;
+  letter-spacing: 1px;
+  line-height: 1.5;
+}
+
+.client-infomation span {
+  display: block;
+}
+
+.client-infomation span.label {
+  color: var(--bs-gray-600);
+  font-size: 16px;
+}
+
+.client-infomation span.info {
+  color: var(--bs-gray-800);
+  font-size: 20px;
+}
+
+.dynamic-box,
+.dynamic-box .text-field,
+.health-payment form .check-field {
+  width: 100%;
+}
+
+.health-payment form .vbicare__dkbs {
+  margin-bottom: 24px;
+  padding: 16px;
+  border: solid 1px #d8d8d8;
+  border-radius: 4px;
+}
+
+.health-payment form .vbicare__dkbs-item {
+  margin-left: 12px;
+}
+
+.health-payment form .vbicare__dkbs-item .text-field>span {
+  color: var(--bs-gray-700);
+  font-weight: 600;
+  text-align: end;
+}
+
+
+/*Iphone(480 x 640)*/
+@media screen and (min-width: 320px) {}
+
+/*Tablet nhỏ(480 x 640)*/
+@media screen and (min-width: 480px) {}
+
+/*Ipad dọc(768 x 1024)*/
+@media screen and (min-width: 768px) {}
+
+/*Ipad ngang(1024 x 768)*/
+@media screen and (min-width: 1024px) {
+  .health-payment .step__controller {
+    display: none;
+  }
+
+  .health-payment {
+    margin: 0;
+    padding-bottom: 0;
+    box-shadow: none;
+  }
+
+  .health-payment form {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .health-payment form .form--left {
+    width: 80%;
+    border-top-left-radius: var(--bs-border-radius-lg);
+    border-top-right-radius: var(--bs-border-radius-lg);
+    box-shadow: 0 -8px 13px -2px rgb(0 0 0 / 24%);
+  }
+
+  .health-payment form .hidden {
+    padding: 0 16px;
+    display: block;
+  }
+
+  .health-payment form .form-group {
+    padding: 0 24px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .health-payment form .full {
+    padding: 0 24px;
+    width: 100%;
+  }
+
+  .health-payment form .full .text-field {
+    width: 100%;
+  }
+
+  .health-payment form .step {
+    padding: 0 16px;
+    display: block;
+    min-height: unset;
+  }
+
+  .gcns__list {
+    padding: 8px 24px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .gcns__list button {
+    margin: 0;
+    width: 20%;
+    height: 42px;
+  }
+
+  .gcns__template {
+    padding-left: 24px;
+    width: 80%;
+  }
+
+  .gcns__item {
+    margin-right: 16px;
+    padding: 6px 8px;
+  }
+
+  .dynamic-box {
+    padding-left: 24px;
+    width: 48%;
+  }
+
+  .health-payment form .vbicare__dkbs {
+    height: 263px;
+    width: 45%;
+    margin: 12px 24px 0 0;
+    padding: 16px;
+    border: solid 1px #d8d8d8;
+    border-radius: 4px;
+  }
+}
+
+/* Màn hình desktop(1024 x 1280) */
+@media screen and (min-width: 1280px) {}

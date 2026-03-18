@@ -1,0 +1,60 @@
+.pointat-template {
+  display: flex;
+  flex-direction: row;
+}
+
+.pointat__icon {
+  padding: 6px;
+  width: 43px;
+  height: 43px;
+  border-radius: var(--bs-border-radius-lg);
+  background-color: var(--chill-blue);
+  background-image: url(../../../assets/frontend/images/bu/term_sprite.svg?v=1);
+  display: inline-block;
+}
+
+.pointat__right {
+  padding: 8px;
+}
+
+p {
+  width: 160px;
+  line-height: 0.5;
+  vertical-align: center;
+  color: var(--bs-gray-700);
+}
+
+.childLabel {
+  color: var(--bs-gray-900);
+  font-weight: var(--bs-body-font-weight-2);
+}
+
+
+/* ico-icon assets css */
+.ico-1 {
+  background-position: -304px -170px;
+}
+
+.ico-2 {
+  background-position: -413px -170px;
+}
+
+.ico-3 {
+  background-position: 239px -170px;
+}
+
+
+/*Iphone(480 x 640)*/
+@media screen and (min-width: 320px) {}
+
+/*Tablet nhỏ(480 x 640)*/
+@media screen and (min-width: 480px) {}
+
+/*Ipad dọc(768 x 1024)*/
+@media screen and (min-width: 768px) {}
+
+/*Ipad ngang(1024 x 768)*/
+@media screen and (min-width: 1024px) {}
+
+/* Màn hình desktop(1024 x 1280) */
+@media screen and (min-width: 1280px) {}

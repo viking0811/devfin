@@ -1,0 +1,54 @@
+.product-card {
+  /* margin-bottom: 12px;
+  padding: 8px;
+  width: 118px;
+  height: 118px;
+  border: 1px solid var(--bs-gray-300);
+  border-radius: var(--bs-border-radius-xl); */
+}
+
+.product-card__img {
+  margin: auto;
+  width: 60%;
+  height: 60%;
+  border-radius: 50%;
+  object-fit: contain;
+}
+
+.product-card__name {
+  margin: auto;
+  max-width: 96%;
+  text-align: center;
+  color: var(--bs-gray-900);
+  font-size: 13px;
+  font-weight: var(--bs-body-font-weight-2);
+  vertical-align: bottom;
+}
+
+
+/*Iphone(480 x 640)*/
+@media screen and (min-width: 320px) {}
+
+/*Tablet nhỏ(480 x 640)*/
+@media screen and (min-width: 480px) {}
+
+/*Ipad dọc(768 x 1024)*/
+@media screen and (min-width: 768px) {}
+
+/*Ipad ngang(1024 x 768)*/
+@media screen and (min-width: 1024px) {
+  .product-card__img {
+    width: 60%;
+    height: auto;
+  }
+
+  .product-card__name {
+    padding: 2px 0;
+    max-width: 80%;
+    color: var(--bs-gray-800);
+    font-size: 14px;
+  }
+}
+
+/* Màn hình desktop(1024 x 1280) */
+@media screen and (min-width: 1280px) {}

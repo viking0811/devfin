@@ -1,0 +1,9 @@
+<app-header [isLoggedIn]="isLoggedIn" [categories]="categories" [products]="products"
+[isHome]="isHome" [isAdmin]="isAdmin" *ngIf="!hiddenHeader"></app-header>
+
+<router-outlet></router-outlet>
+
+<app-footer [categories]="categories" [products]="products"
+[hiddenTopFooter]="hiddenTopFooter" *ngIf="!hiddenFooter"></app-footer>
+
+<app-toast aria-live="polite" aria-atomic="true"></app-toast>

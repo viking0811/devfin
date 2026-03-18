@@ -1,0 +1,127 @@
+.info-card-template {
+  margin: 0 0 0 16px;
+  padding: 12px;
+  min-width: 140px;
+  height: 200px;
+  border-radius: var(--bs-border-radius-lg);
+  background-color: var(--bs-white);
+  border-left: 5px solid var(--purple-color);
+  box-shadow: 8px 8px 8px var(--bs-gray-200);
+}
+
+.info-card-template:hover {
+  position: relative;
+  z-index: 1;
+  border: 0;
+  transform: scale(1.1);
+  -webkit-transform: scale(1.1);
+  transition: all 0.5s ease-out;
+  border-left: 5px solid var(--finlife-color);
+  -webkit-box-shadow: 0 0 40px 0 rgb(0 0 0 / 20%);
+  box-shadow: 0 0 40px 0 rgb(0 0 0 / 20%);
+  cursor: auto;
+}
+
+.info-card__img {
+  width: 24px;
+  height: 28px;
+  display: inline-block;
+  background: url(../../../assets/images/home-v1/best-place-icons.png) no-repeat;
+  background-size: 100%;
+}
+
+.info-card__upper {
+  display: flex;
+  flex-direction: row;
+}
+
+.info-card__first-letter {
+  margin: auto;
+  padding: 0 8px;
+  color: var(--purple-color);
+  font-size: var(--fs-16);
+  font-weight: var(--fw-500);
+}
+
+.info-card__inner-content {
+  padding-top: 8px;
+  color: var(--bs-gray-600);
+  font-size: var(--fs-12);
+  font-weight: var(--fw-500);
+}
+
+/* top-icon assets css */
+.firer {
+  background-position: 0 0;
+}
+
+.glass {
+  background-position: 0 -30px;
+}
+
+.emoji {
+  background-position: 0 -64px;
+}
+
+.woman {
+  background-position: 0 -95px;
+}
+
+/* change border-color css */
+.purple {
+  border-color: var(--purple-color);
+  color: var(--purple-color);
+}
+
+.cyan {
+  border-color: var(--cyan-color);
+  color: var(--cyan-color);
+}
+
+.green {
+  border-color: var(--green-color);
+  color: var(--green-color);
+}
+
+.orange {
+  border-color: var(--orange-color);
+  color: var(--orange-color);
+}
+
+
+/*Iphone(480 x 640)*/
+@media screen and (min-width: 320px) {}
+
+/*Tablet nhỏ(480 x 640)*/
+@media screen and (min-width: 480px) {}
+
+/*Ipad dọc(768 x 1024)*/
+@media screen and (min-width: 768px) {}
+
+/*Ipad ngang(1024 x 768)*/
+@media screen and (min-width: 1024px) {
+  .info-card-template {
+    width: 200px;
+    height: 200px;
+    -webkit-box-shadow: 0 6px 16px rgba(52, 105, 203, 0.16);
+    box-shadow: 0 6px 16px rgba(52, 105, 203, 0.16);
+    -webkit-transition: all 0.1s ease-in-out;
+    transition: all 0.1s ease-in-out;
+  }
+
+  .info-card__upper {}
+
+  .info-card__img {}
+
+  .info-card__first-letter {}
+
+  .info-card__inner-content {
+    color: var(--bs-gray-900);
+    font-size: 15px;
+    font-weight: var(--fw-400);
+    letter-spacing: 1px;
+  }
+}
+
+/* Màn hình desktop(1024 x 1280) */
+@media screen and (min-width: 1280px) {}

@@ -1,0 +1,112 @@
+.contact{
+  padding: 16px;
+  background-color: var(--finlife-color);
+}
+.contact__content{
+  padding-bottom: 54px;
+}
+.contact__router-line{
+  color: var(--bs-white);
+  font-size: 10px;
+}
+.contact__description{
+  display: flex;
+  color: var(--bs-white);
+  font-size: var(--fs-16);
+  line-height: 24px;
+}
+.contact__fiimee-special{
+  list-style: none;
+  font-size: 15px;
+}
+.contact__login{
+  padding: 16px;
+  background-color: var( --bs-white);
+  border-radius: 10px;
+}
+.bg{
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+}
+.contact__text ul{
+  margin: 0;
+  padding: 0;
+}
+.contact__image{
+  position: relative;
+  top: -120px;
+}
+.contact__login-head{
+  font-size: var(--fs-20);
+  font-weight: var(--fw-500);
+}
+.contact__login-label{
+  color: var(--bs-gray-700);
+  font-size: var(--fs-14);
+}
+.fiimee-special__child{
+  padding: 0 8px;
+  position: relative;
+  top: -2px;
+}
+.material-icons{
+  font-size: 18px;
+  color: var( --bs-yellow);
+}
+.contact__needhelp{
+  margin-top: 16px;
+  padding: 16px;
+  background-color: var(--bs-white);
+  border-radius: 10px;
+}
+.contact-needhelp__head{
+  font-size: var(--fs-20);
+  font-weight: var(--fw-500);
+}
+.contact-help__thanks{
+  font-size: var(--fs-14);
+}
+.contact-help__low{
+  padding: 8px 0;
+  display: flex;
+  flex-direction: row;
+}
+.contact__needhelp__image{
+
+}
+.contact__needhelp__text{
+  padding: 0 8px;
+}
+.text{
+  color: var(--bs-aqua);
+  font-size: 13px;
+  opacity: 0.5;
+}
+.number{
+  color: var(--bs-aqua);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-500);
+}
+
+
+/*Iphone(480 x 640)*/
+@media screen and (min-width: 320px){
+
+}
+/*Tablet nhỏ(480 x 640)*/
+@media screen and (min-width: 480px){
+
+}
+/*Ipad dọc(768 x 1024)*/
+@media screen and (min-width: 768px){
+
+}
+/*Ipad ngang(1024 x 768)*/
+@media screen and (min-width: 1024px){
+
+}
+/* Màn hình desktop(1024 x 1280) */
+@media screen and (min-width: 1280px) {
+
+}

@@ -1,0 +1,123 @@
+.step__controller--template {
+  margin: auto;
+  padding: 16px 16px 0 16px;
+  width: 96%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  position: relative;
+}
+
+.step__controller--template>div {
+  z-index: 9;
+}
+
+input[type="range"]#timeline {
+  margin: 18px 20px;
+  width: 80%;
+  height: 3px;
+  -webkit-appearance: none;
+  appearance: none;
+  overflow: hidden;
+  position: absolute;
+  top: 10px;
+  z-index: 1;
+}
+
+::-webkit-slider-runnable-track {
+  background: var(--bs-gray-500);
+}
+
+
+/*
+ * 1. Set to 0 width and remove border for a slider without a thumb
+ * 2. Shadow is negative the full width of the input and has a spread
+ *    of the width of the input.
+ */
+::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 1px; /* 1 */
+  height: 1px;
+  background: var(--finlife-color);
+  box-shadow: -200px 0 0 200px var(--finlife-color); /* 2 */
+  border: 1px solid transparent; /* 1 */
+}
+
+::-moz-range-track {
+  height: 1px;
+  background: var(--bs-gray-500);
+}
+
+::-moz-range-thumb {
+  background: var(--bs-gray-500);
+  height: 1px;
+  width: 1px;
+  border: 1px solid transparent;
+  box-shadow: -200px 0 0 200px var(--finlife-color);
+  box-sizing: border-box;
+}
+
+::-ms-fill-lower {
+  background: var(--finlife-color);
+}
+
+::-ms-thumb {
+  background: var(--bs-gray-500);
+  border: 1px solid transparent;
+  height: 1px;
+  width: 1px;
+  box-sizing: border-box;
+}
+
+::-ms-ticks-after {
+  display: none;
+}
+
+::-ms-ticks-before {
+  display: none;
+}
+
+::-ms-track {
+  background: var(--bs-gray-500);
+  color: transparent;
+  height: 3px;
+  border: none;
+}
+
+::-ms-tooltip {
+  display: none;
+}
+
+.step-thumb {
+  margin: auto;
+  padding: 3px;
+  display: block;
+  width: 28px;
+  height: 28px;
+  font-size: var(--fs-16);
+  text-align: center;
+  color: var(--bs-black);
+  background-color: var(--bs-white);
+  border: 1px solid var(--bs-black);
+  border-radius: 50%;
+  transition: all 0.2s ease-out;
+}
+
+.step-label {
+  padding-top: 3px;
+  color: var(--bs-gray-600);
+  font-size: var(--fs-12);
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.active {
+  color: var(--bs-white) !important;
+  background-color: var(--finlife-color);
+  border: 1px solid var(--finlife-color);
+  transition: all 0.2s ease-out;
+}

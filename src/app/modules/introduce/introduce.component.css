@@ -1,0 +1,159 @@
+.introduce{
+
+}
+.tabs_menu{
+  display: flex;
+  flex-direction: row;
+}
+.tabs_menu--block{
+  margin: auto;
+  padding: 14px 18px;
+  width: 250%;
+  box-shadow: 0 3px 24px rgba(0,0,0,.1);
+  background-color: var(--bs-white);
+}
+.line{
+  margin: 40px 0;
+  width: 10%;
+  height: 1px;
+  background-color: var(--bs-gray-500);
+}
+.tabs_menu--router{
+  padding: 14px 18px;
+  text-align: center;
+  background-color: var(--blue-color);
+  color: var(--bs-white);
+  border-radius: 6px;
+  font-size: 15px;
+  display: block;
+  text-transform: uppercase;
+}
+.introduce_tabs_image{
+  display: flex;
+  flex-direction: row;
+}
+.introduce_tabs_image img{
+  width: 25%;
+  padding: 0 15px;
+  margin: 20px 0 15px 0;
+  object-fit: contain;
+}
+.introduce_firt_text{
+  margin-top: 30px;
+  margin-left: 10px;
+  width: 95%;
+}
+.introduce_firt_text h1{
+  margin: 10px;
+  font-size: 18px;
+  font-weight: var(--fw-500);
+
+}
+.introduce_firt_text p{
+  margin: 10px;
+  font-size: 16px;
+  }
+.introduce_second_text img{
+  margin: auto;
+  width: 300px;
+  height: 200px;
+  object-fit: contain;
+}
+.introduce_text_title{
+  margin-top: 20px;
+  margin-left: 20px;
+  font-size: 22px;
+  font-weight: var(--fw-500);
+}
+.introduce_second_text p{
+  margin-left: 20px;
+  font-size: 16px;
+  opacity: 0.5;
+}
+.introduce_third_text{
+  margin: 10px;
+  font-size: 16px;
+}
+.introduce_text_second_title{
+  margin-top: 50px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: var(--fw-500);
+}
+.introduce_third_text img{
+  margin: auto;
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+.introduce_third_text p{
+  margin-left: 20px;
+  text-align: center;
+  font-size: 16px;
+  opacity: 0.5;
+}
+.row_reverse{
+  flex-direction: row-reverse;
+}
+
+/*Iphone(480 x 640)*/
+@media screen and (min-width: 320px){
+
+}
+/*Tablet nhỏ(480 x 640)*/
+@media screen and (min-width: 480px){
+
+}
+/*Ipad dọc(768 x 1024)*/
+@media screen and (min-width: 768px){
+
+}
+/*Ipad ngang(1024 x 768)*/
+@media screen and (min-width: 1024px){
+
+}
+/* Màn hình desktop(1024 x 1280) */
+@media screen and (min-width: 1280px) {
+  .introduce_third_text{
+    margin: 10px;
+    display: table-cell;
+    font-size: 16px;
+  }
+  .introduce_second_text{
+    margin: 100px 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .tabs_menu--block{
+    margin: auto;
+    padding: 14px 18px;
+    width: 40%;
+    box-shadow: 0 3px 24px rgba(0,0,0,.1);
+    background-color: var(--bs-white);
+  }
+  .line{
+    margin: 40px 0;
+    width: 30%;
+    height: 1px;
+    background-color: var(--bs-gray-300);
+  }
+  .introduce_second_text img{
+    margin: auto;
+    width: 400px;
+    height: 300px;
+  }
+  .tabs_menu{
+    width: 100%;
+  }
+  .tabs_menu--router{
+    padding: 14px 18px;
+    text-align: center;
+    background-color: var(--blue-color);;
+    color: var(--bs-white);
+    border-radius: 6px;
+    font-size: 15px;
+    display: block;
+    text-transform: uppercase;
+  }
+}

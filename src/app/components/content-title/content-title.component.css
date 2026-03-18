@@ -1,0 +1,61 @@
+.content-title{
+  margin-left: 10px;
+}
+.content-title__label{
+  color: var(--bs-gray-800);
+  font-size: var(--bs-body-font-size-2);
+  /* font-weight: var(--bs-body-font-weight-2); */
+  line-height: 1.2;
+  text-align: left;
+}
+.content-title__underline{
+  width: 70px;
+  height: 4px;
+  background-color: var(--blue-color);
+}
+.content-title__underline-more{
+  margin-top: -10px;
+
+}
+.notline{
+  display: none;
+}
+.start{
+  text-align: start;
+}
+
+
+/*Iphone(480 x 640)*/
+@media screen and (min-width: 320px){
+
+}
+/*Tablet nhỏ(480 x 640)*/
+@media screen and (min-width: 480px){
+
+}
+/*Ipad dọc(768 x 1024)*/
+@media screen and (min-width: 768px){
+  .content-title__label{
+    font-size: var(--fs-24);
+    text-align: start;
+  }
+}
+/*Ipad ngang(1024 x 768)*/
+@media screen and (min-width: 1024px){
+  .content-title{
+
+  }
+  .content-title__label{
+  font-size: 30px;
+  }
+  .content-title__underline{
+    margin: 8px 0;
+  }
+  .content-title__underline-more{
+
+  }
+}
+/* Màn hình desktop(1024 x 1280) */
+@media screen and (min-width: 1280px) {
+
+}

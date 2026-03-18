@@ -1,0 +1,201 @@
+.product__title {
+  margin: auto;
+  padding-top: 10px;
+  width: 90%;
+  height: 55px;
+  text-align: center;
+  border-radius: var(--bs-border-radius-lg);
+  box-shadow: 0 3px 13px -2px rgb(0 0 0 / 24%);
+}
+
+/* .step-and-total {
+  width: 100%;
+  height: 54px;
+  color: var(--bs-white);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  position: fixed;
+  bottom: 0px;
+  background-color: var(--finlife-color);
+  border-top-left-radius: var(--bs-border-radius-xl);
+  border-top-right-radius: var(--bs-border-radius-xl);
+  z-index: 999;
+} */
+
+.step-and-total {
+  display: flex;
+  justify-content: space-between;
+}
+
+.step-and-total>button {
+  width: 48%;
+  height: 37px;
+}
+
+.back {
+  border: 1px solid var(--finlife-color);
+  background-color: var(--bs-white);
+  color: var(--finlife-color);
+  border-radius: 5px;
+}
+
+.next {
+  border: var(--finlife-color);
+  background-color: var(--finlife-color);
+  color: var(--bs-white);
+  border-radius: 5px;
+}
+
+.step-and-total>p:nth-child(2) {
+  padding: 8px 0;
+}
+
+.step-and-total>.step>.material-icons {
+  line-height: 0.8;
+}
+
+.step-text {
+  margin-top: 2px;
+}
+
+.step-and-total a {
+  color: var(--bs-white);
+}
+
+.step-and-total .step {
+  padding: 18px 0;
+  width: 55px;
+  display: flex;
+  font-size: var(--fs-16);
+  transition: all 0.1s ease-out;
+}
+
+.step-and-total .hide {
+  padding: 8px 0;
+  width: 55px;
+  font-size: var(--fs-16);
+  color: var(--finlife-color);
+  transition: all 0.1s ease-out;
+}
+
+.step-and-total .hide span {
+  padding: 8px 0;
+  font-size: var(--fs-16);
+  color: var(--finlife-color);
+  transition: all 0.1s ease-out;
+}
+
+.step-fee {
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.last-step--label {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.last-step--label span {
+  margin-top: 8px;
+  font-size: var(--fs-16);
+}
+
+.form__payment {
+  margin: 8px auto;
+  padding: 12px;
+  display: block;
+  width: 80%;
+  color: var(--bs-white);
+  text-align: center;
+  background-color: var(--finlife-color);
+  border-radius: var(--bs-border-radius-lg);
+  border: none;
+}
+
+.form__payment--thumb {
+  width: 32px;
+  object-fit: contain;
+}
+
+.form__payment--voucher {
+  padding: 6px 8px;
+}
+
+.hide-launcher {
+  display: none;
+}
+
+#webview-step {
+  min-height: 35rem;
+  background-color: var(--bs-white);
+  background-image: url(../../../assets/images/bottomstriptslide.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: bottom;
+  border-radius: var(--bs-border-radius-lg);
+}
+
+#webview-step span {
+  display: block;
+  font-weight: 500;
+  letter-spacing: 1px;
+  line-height: 1.5;
+}
+
+#webview-step span.label {
+  color: var(--bs-gray-600);
+  font-size: 16px;
+}
+
+#webview-step span.info {
+  color: var(--bs-gray-800);
+  font-size: 20px;
+}
+
+#webview-step span.fee {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+
+
+/*Iphone(480 x 640)*/
+@media screen and (min-width: 320px) {
+  #last-step {
+    min-height: 35rem;
+    background-color: var(--bs-white);
+    background-image: url(../../../assets/frontend/images/payment_bg.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: bottom;
+    border-radius: var(--bs-border-radius-lg);
+  }
+}
+
+/*Tablet nhỏ(480 x 640)*/
+@media screen and (min-width: 480px) {}
+
+/*Ipad dọc(768 x 1024)*/
+@media screen and (min-width: 768px) {}
+
+/*Ipad ngang(1024 x 768)*/
+@media screen and (min-width: 1024px) {
+  .step-and-total {
+    display: none;
+  }
+
+  #last-step {
+    margin-left: 16px;
+    padding: 16px;
+    width: 20rem;
+    height: fit-content;
+    background-color: var(--bs-white);
+    border-radius: var(--bs-border-radius-lg);
+    box-shadow: 0 3px 13px -2px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Màn hình desktop(1024 x 1280) */
+@media screen and (min-width: 1280px) {}

@@ -1,0 +1,44 @@
+.help-card-template{
+  margin: 16px 0;
+  padding: 16px;
+  border: 1.5px solid var(--bs-gray-500);
+  border-radius: var(--bs-border-radius-xl);
+}
+.help-card__action{
+  text-decoration: none;
+  display: flex;
+  flex-direction: row;
+}
+.help-card__icon{
+  margin: 16px;
+  width: 25px;
+  height: 25px;
+  background: no-repeat url(../../../assets/images/home-v1/btn-icons.png);
+  display: inline-block;
+  background-size: 320%;
+}
+.help-card__right{
+  margin: auto;
+  padding-top: 8px;
+}
+.help-card__right p{
+  text-align: center;
+  line-height: 0.8;
+  font-size: var(--fs-18);
+  font-weight: var(--fw-500);
+}
+.help-card__head{
+  color: var(--bs-gray);
+}
+.help-card__info{
+  color: var(--bs-gray-900);
+}
+
+
+/* btn-icon assets css */
+.send {
+  background-position: 0px 0px;
+}
+.call {
+  background-position: -58px 0px;
+}

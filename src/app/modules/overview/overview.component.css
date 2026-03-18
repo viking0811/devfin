@@ -1,0 +1,144 @@
+.admin-body {
+  margin-left: 15.1875rem;
+  z-index: 0;
+}
+
+.admin-body .container-fluid {
+  padding: 15px 30px 0;
+}
+
+.mt-3,
+.my-3 {
+  margin-top: 1rem !important;
+}
+
+.container-fluid {
+  width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+.card {
+  margin-bottom: 30px;
+  border: 0px;
+  border-radius: 0.625rem;
+  box-shadow: 6px 11px 41px -28px #a99de7;
+}
+
+.gradient-1 {
+  color: #fff !important;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  word-wrap: break-word;
+  background-color: #fff;
+  background-clip: border-box;
+  border: 1px solid rgba(0, 0, 0, 0.125);
+  border-radius: 0.25rem;
+}
+
+.gradient-1,
+.dropdown-mega-menu .ext-link.link-1 a,
+.morris-hover,
+.datamaps-hoverover {
+  background-image: linear-gradient(230deg, #759bff, #843cf6);
+}
+
+.gradient-2,
+.dropdown-mega-menu .ext-link.link-3 a {
+  background-image: linear-gradient(230deg, #fc5286, #fbaaa2);
+}
+
+.gradient-3,
+.dropdown-mega-menu .ext-link.link-2 a,
+.header-right .icons .user-img .activity {
+  background-image: linear-gradient(230deg, #ffc480, #ff763b);
+}
+
+.gradient-4,
+.sidebar-right .nav-tabs .nav-item .nav-link.active::after,
+.sidebar-right .nav-tabs .nav-item .nav-link.active span i::before {
+  background-image: linear-gradient(230deg, #0e4cfd, #6a8eff);
+}
+
+.card .card-body {
+  padding: 1.88rem 1.81rem;
+}
+
+.card-body {
+  flex: 1 1 auto;
+  padding: 1.25rem;
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 18px;
+}
+
+.text-white {
+  color: #fff !important;
+}
+
+.card-title {
+  margin-bottom: 0.75rem;
+}
+
+.d-inline-block {
+  display: inline-block !important;
+}
+
+.opacity-5 {
+  opacity: 0.5;
+}
+
+.display-5 {
+  font-size: 3rem;
+}
+
+.float-right {
+  float: right !important;
+}
+
+h3 {
+  font-size: 32px;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: 42px;
+  text-transform: uppercase;
+}
+
+.gradient-5 {
+  background: rgb(59,59,255);
+  background: linear-gradient(130deg, rgba(59,59,255,1) 0%, rgba(255,196,87,1) 100%);
+}
+
+.gradient-6 {
+  background: rgb(51,51,252);
+  background: linear-gradient(140deg, rgba(51,51,252,1) 0%, rgba(162,255,145,1) 100%);
+}
+
+.gradient-7 {
+  background: rgb(72,72,255);
+  background: linear-gradient(130deg, rgba(72,72,255,1) 0%, rgba(255,115,84,1) 100%);
+}
+
+.gradient-8 {
+  background: rgb(32,70,255);
+  background: linear-gradient(130deg, rgba(32,70,255,1) 20%, rgba(109,226,254,1) 100%);
+}

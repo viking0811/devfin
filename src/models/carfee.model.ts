@@ -1,0 +1,76 @@
+export interface ITCarFee {
+  bieN_XE: string,
+  sO_MAY: string,
+  sO_KHUNG: string,
+  nguoN_GOC?: string,
+  hanG_XE: string,
+  hieU_XE: string,
+  naM_SX: string,
+  sO_CN: string,
+  ttai: string,
+  ngaY_HL: string,
+  ngaY_KT: string,
+  tn: string,
+  tt: string,
+  tb: string,
+  tk: string,
+  tl: string,
+  bbtn: string,
+  mdsd: string,
+  mdsdn: string,
+  xeN1: string,
+  xeN2: string,
+  xeN3: string,
+  xeN4: string,
+  xeN5: string,
+  xeN6: string,
+  xeN7: string,
+  xeN8: string,
+  xeN10: string,
+  mdsdh: string,
+  xeH1: string,
+  xeH2: string,
+  xeH3: string,
+  xeH4: string,
+  xeH5: string,
+  xeH6: string,
+  xeH7: string,
+  xeH8: string,
+  xeH9?: string,
+  xeH10?: string,
+  mdsdt: string,
+  xeT1: string,
+  xeT2: string
+}
+
+export interface ITCarForm {
+  nv: string,
+  kieU_HD: string,
+  ttoan: string | number,
+  lkh: string,
+  ten: string,
+  cmt: string,
+  files: any,
+  nG_SINH: string,
+  gioi: string,
+  mobi: string,
+  email: string,
+  dchi: string,
+  dbhm: string,
+  lkhm: string,
+  tenm: string,
+  cmtm: string,
+  fileMs: any,
+  nG_SINHM: string,
+  mobim: string,
+  emailm: string,
+  dchim: string,
+  nguoiGioiThieu: string
+  tensanpham: string
+  goisanpham?: string
+  thoihan: string
+  iddangky: string
+  magioithieu: string
+  moiquanhe: string
+  user_Code: string
+}

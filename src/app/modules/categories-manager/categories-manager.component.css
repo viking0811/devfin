@@ -1,0 +1,50 @@
+@import url(../../components/input/input.component.css);
+
+.admin-body {
+  padding: 6rem 0 6rem 16rem;
+}
+
+.page-titles {
+  padding: 0 8px;
+}
+
+.flex {
+  display: flex;
+  flex-direction: row;
+}
+
+.space {
+  justify-content: space-between;
+}
+
+.around {
+  justify-content: space-around;
+}
+
+.admin__container-head {
+  color: var(--bs-gray-800);
+  font-size: 24px;
+  font-weight: 500;
+}
+
+table {
+  vertical-align: middle;
+  text-align: center;
+}
+
+table thead {
+  color: var(--bs-gray-800);
+  font-size: 16px;
+  font-weight: 500;
+  border-bottom: 2px solid var(--finlife-color);
+}
+
+.start {
+  text-align: left;
+}
+
+.modal-title {
+  margin: 0;
+  font-size: 27px;
+  font-weight: 500;
+}

@@ -1,0 +1,445 @@
+/* You can add global styles to this file, and also import other style files */
+@import url("https://fonts.googleapis.com/icon?family=Material+Icons");
+@import "~@fortawesome/fontawesome-free/css/all.css";
+@import "~@fortawesome/fontawesome-free/css/fontawesome.css";
+
+html {
+  margin: 0 auto;
+  height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Roboto, OpenSans, -apple-system, system-ui, "Montserrat",
+    "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+.container {
+  padding: 0 !important;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+}
+
+body {
+  line-height: 1.5;
+}
+
+body::-webkit-scrollbar {
+  width: 6px;
+}
+
+body::-webkit-scrollbar-thumb {
+  background-image: linear-gradient(to bottom, #2b32b2, var(--links-color));
+  border-radius: 50px;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  outline: none;
+}
+
+input {
+  caret-color: var(--finlife-color);
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+a {
+  text-decoration: none !important;
+}
+
+:root {
+  --finlife-color: #0462b9;
+  --links-color: #2c9cdb;
+  --title-underline-color: #2c4ab0;
+  --gray-bg: #f5f6fb;
+  --chill-bg: #f7f9ff;
+  --blue-color: #0065ff;
+  --chill-blue: #deebff;
+  --light-blue: #f2f6ff;
+  --purplish-color: #776bfd;
+  --purple-color: #2d3bd9;
+  --dark-purple: #253858;
+  --light-purple: #998dd9;
+  --auth-color: #556afa;
+  --cyan-color: #0cbdf3;
+  --green-color: #47d990;
+  --orangish-color: #ff9b2c;
+  --orange-color: #fec400;
+  --fs-12: 12px;
+  --fs-14: 14px;
+  --fs-16: 16px;
+  --fs-18: 18px;
+  --fs-20: 20px;
+  --fs-24: 24px;
+  --fs-36: 36px;
+  --fs-42: 42px;
+  --fs-54: 54px;
+  --fw-400: 400;
+  --fw-500: 500;
+  --fw-600: 600;
+  --fw-700: 700;
+  --fw-800: 800;
+  --fw-900: 900;
+
+  --bs-blue: #0d6efd;
+  --bs-aqua: #007bff;
+  --bs-indigo: #6610f2;
+  --bs-purple: #6f42c1;
+  --bs-pink: #d63384;
+  --bs-red: #dc3545;
+  --bs-orange: #fd7e14;
+  --bs-yellow: #ffc107;
+  --bs-green: #198754;
+  --bs-teal: #20c997;
+  --bs-cyan: #0dcaf0;
+  --bs-black: #000;
+  --bs-white: #fff;
+  --bs-gray: #6c757d;
+  --bs-gray-dark: #343a40;
+  --bs-gray-100: #f8f9fa;
+  --bs-gray-200: #e9ecef;
+  --bs-gray-300: #dee2e6;
+  --bs-gray-400: #ced4da;
+  --bs-gray-500: #adb5bd;
+  --bs-gray-600: #6c757d;
+  --bs-gray-700: #495057;
+  --bs-gray-800: #343a40;
+  --bs-gray-900: #212529;
+  --bs-primary: #0d6efd;
+  --bs-secondary: #6c757d;
+  --bs-success: #198754;
+  --bs-info: #0dcaf0;
+  --bs-warning: #ffc107;
+  --bs-danger: #dc3545;
+  --bs-light: #f8f9fa;
+  --bs-dark: #212529;
+  --bs-primary-rgb: 13, 110, 253;
+  --bs-secondary-rgb: 108, 117, 125;
+  --bs-success-rgb: 25, 135, 84;
+  --bs-info-rgb: 13, 202, 240;
+  --bs-warning-rgb: 255, 193, 7;
+  --bs-danger-rgb: 220, 53, 69;
+  --bs-light-rgb: 248, 249, 250;
+  --bs-dark-rgb: 33, 37, 41;
+  --bs-white-rgb: 255, 255, 255;
+  --bs-black-rgb: 0, 0, 0;
+  --bs-body-color-rgb: 33, 37, 41;
+  --bs-body-bg-rgb: 255, 255, 255;
+  --bs-font-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --bs-font-monospace: SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+  --bs-gradient: linear-gradient(180deg,
+      rgba(255, 255, 255, 0.15),
+      rgba(255, 255, 255, 0));
+  --bs-body-font-family: var(--bs-font-sans-serif);
+  --bs-body-font-size: 1rem;
+  --bs-body-font-size-2: 1.2rem;
+  --bs-body-font-size-3: 1.5rem;
+  --bs-body-font-weight: 400;
+  --bs-body-font-weight-2: 500;
+  --bs-body-font-weight-3: 600;
+  --bs-body-line-height: 1.5;
+  --bs-body-color: #212529;
+  --bs-body-bg: #fff;
+  --bs-border-width: 1px;
+  --bs-border-style: solid;
+  --bs-border-color: #dee2e6;
+  --bs-border-color-translucent: rgba(0, 0, 0, 0.175);
+  --bs-border-radius: 0.375rem;
+  --bs-border-radius-sm: 0.25rem;
+  --bs-border-radius-lg: 0.5rem;
+  --bs-border-radius-xl: 1rem;
+  --bs-border-radius-2xl: 2rem;
+  --bs-border-radius-pill: 50rem;
+  --bs-heading-color: ;
+  --bs-link-color: #0d6efd;
+  --bs-link-hover-color: #0a58ca;
+  --bs-code-color: #d63384;
+  --bs-highlight-bg: #fff3cd;
+  --bs-margin: 1rem;
+  --bs-margin-2: 2rem;
+  --bs-width: 5rem;
+  --bs-width-1: 8rem;
+  --bs-width-2: 10rem;
+}
+
+.valid,
+.invalid,.alertMessage {
+  padding-left: 8px;
+  height: 21px;
+  font-weight: var(--fw-500);
+}
+
+.valid {
+  color: var(--bs-white);
+}
+
+.invalid {
+  color: var(--bs-red);
+}
+.alertMessage {
+  color: var(--bs-warning);
+}
+.other-hidden,
+.gender-hidden,
+.mobile-hidden,
+.content--overflow {
+  display: none !important;
+}
+
+.backdrop {
+  background-color: var(--dark-purple);
+  opacity: 0.8 !important;
+}
+
+.admin-body {
+  padding-top: 72px;
+  background-color: var(--bs-gray-100);
+  min-height: 100vh;
+}
+
+.admin__container {
+  margin: 0 16px 24px 8px;
+  padding: 24px;
+  background-color: var(--bs-body-bg);
+  border-radius: var(--bs-border-radius-lg);
+  box-shadow: 0 6px 16px rgb(52 105 203 / 16%);
+}
+
+.true {
+  color: var(--bs-green);
+}
+
+.false {
+  color: var(--bs-red);
+}
+
+.disabled {
+  color: var(--bs-gray-500);
+}
+
+.disableBtn {
+  color: var(--bs-gray-500) !important;
+  opacity: .5 !important;
+}
+
+.breadcrumb,
+button,
+img,
+table,
+.material-icons {
+  cursor: pointer;
+}
+
+/* .webview {
+  background-color: rgb(28, 124, 190) !important;
+} */
+
+.webview-cl {
+  color: rgb(28, 124, 190) !important;
+}
+
+input[type=date] {
+  min-width: 96%;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    /* display: none; <- Crashes Chrome on hover */
+    -webkit-appearance: none;
+    margin: 0; /* <-- Apparently some margin are still there even though it's hidden */
+}
+
+input[type=number] {
+    -moz-appearance: textfield; /* Firefox */
+}
+
+.divider {
+  margin: 0.5rem 0;
+  width: 100%;
+  height: 0.8px;
+  background-color: var(--bs-gray-300);
+}
+
+.add-box {
+  /* bottom: 34.8% !important; */
+  height: 47% !important;
+}
+
+.modal--25 {
+  height: 25% !important;
+  z-index: 1046 !important;
+}
+
+.modal--35 {
+  height: 35% !important;
+  z-index: 1046 !important;
+}
+
+.unset-modal .modal-content {
+  border: unset;
+}
+
+.notice-payment {
+  margin-top: 15px;
+  color: red;
+  font-weight: 500;
+  font-size: 13px;
+}
+
+.flex {
+  display: flex;
+  flex-direction: row;
+}
+
+.space {
+  justify-content: space-between;
+}
+
+.w-auto {
+  width: auto !important;
+}
+
+.h-auto {
+  height: auto !important;
+}
+
+.btn--cancel {
+  width: 24px;
+  height: 24px;
+  top: -10px;
+  right: -10px;
+  color: red;
+  background-color: white;
+  border-radius: 24px;
+  border: none;
+}
+
+
+/***** responsive css template *****/
+
+/*Iphone(480 x 640)*/
+@media screen and (min-width: 320px) {}
+
+/*Tablet nhỏ(480 x 640)*/
+@media screen and (min-width: 480px) {}
+
+/*Ipad dọc(768 x 1024)*/
+@media screen and (min-width: 768px) {}
+
+/*Ipad ngang(1024 x 768)*/
+@media screen and (min-width: 1024px) {
+  .mobile-hidden {
+    display: block !important;
+  }
+
+  .desktop-hidden {
+    display: none !important;
+  }
+
+  .special-flex {
+    display: flex;
+  }
+
+  .dialog > .text-field {
+    width: 100% !important;
+  }
+}
+
+/* Màn hình desktop(1024 x 1280) */
+@media screen and (min-width: 1280px) {
+  .container {
+    max-width: 1140px !important;
+  }
+}
+
+/*** Product style ***/
+
+.acare-payment,
+.health-payment,
+.uic-payment,
+.car-payment,
+.mediplus-payment,
+.miccare-payment,
+.motobike-payment {
+  margin: 16px 10px 10px 10px;
+  border-radius: var(--bs-border-radius-lg);
+  box-shadow: 0 3px 13px -2px rgb(0 0 0 / 24%);
+}
+
+.acare-payment,
+.health-payment,
+.uic-payment,
+.car-payment,
+.mediplus-payment,
+.miccare-payment,
+.motobike-payment {
+  margin: 16px 10px 10px 10px;
+  border-radius: var(--bs-border-radius-lg);
+  box-shadow: 0 3px 13px -2px rgb(0 0 0 / 24%);
+}
+
+.acare-payment form .form--left,
+.health-payment form .form--left,
+.uic-payment form .form--left,
+.car-payment form .form--left,
+.mediplus-payment form .form--left,
+.miccare-payment form .form--left,
+.motobike-payment form .form--left {
+  background-color: var(--bs-white);
+}
+
+.acare-payment form .form-grid,
+.uic-payment form .form-grid,
+.car-payment form .form-grid,
+.mediplus-payment form .form-grid,
+.motobike-payment form .form-grid {
+  width: 100%;
+  display: grid;
+  grid: repeat(3, 80px) / auto-flow;
+  grid-template-columns: 1.77fr 1fr;
+  column-gap: 2rem;
+}
+
+.acare-payment form .step,
+.health-payment form .step,
+.uic-payment form .step,
+.mediplus-payment form .step,
+.motobike-payment form .step {
+  padding: 0 16px 64px 16px;
+  display: block;
+  min-height: 36rem;
+}

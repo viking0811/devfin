@@ -1,0 +1,66 @@
+<div class="admin-body">
+  <div class="row page-titles mx-0">
+    <div class="col p-md-0">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item" routerLink="admin/dashboard">Quản lý</li>
+        <li class="breadcrumb-item">Mã giảm giá</li>
+        <li class="breadcrumb-item active">{{ voucherId ? 'Cập nhật' : 'Thêm mới' }}</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="admin__container">
+    <div class="flex space">
+      <span class="admin__container-head">{{ voucherId ? 'Cập nhật' : 'Thêm mới' }} mã giảm giá</span>
+    </div>
+    <div #dialogForm>
+      <div class="modal-body">
+        <form class="row" [formGroup]="form">
+          <div class="w-100 text-field">
+            <label class="mx-1" for="loaiVoucher">Loại voucher<span class="required">*</span></label>
+            <input [readonly]="disableInput" required type="text" id="loaiVoucher" name="loaiVoucher" formControlName="loaiVoucher" />
+            <div class="invalid">
+              <small *ngIf="form.controls['loaiVoucher'].touched && form.controls['loaiVoucher'].hasError('required')">
+                {{ error.required | translate }}
+              </small>
+            </div>
+          </div>
+
+          <div class="w-100 text-field">
+            <label class="mx-1" for="maVoucher">Mã voucher</label>
+            <input readonly type="text" id="maVoucher" name="maVoucher" formControlName="maVoucher" />
+            <div class="invalid">
+              <small *ngIf="form.controls['maVoucher'].touched && form.controls['maVoucher'].hasError('required')">
+                {{ error.required | translate }}
+              </small>
+            </div>
+          </div>
+
+          <div class="w-100 text-field">
+            <label class="mx-1" for="phanTram">Phần trăm<span class="required">*</span></label>
+            <input [readonly]="disableInput" required type="number" id="phanTram" name="phanTram" formControlName="phanTram" />
+            <div class="invalid">
+              <small *ngIf="form.controls['phanTram'].touched && form.controls['phanTram'].hasError('required')">
+                {{ error.required | translate }}
+              </small>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="mx-3 btn btn-primary flex space"
+          [disabled]="this.form.controls['loaiVoucher'].invalid || this.form.controls['maVoucher'].invalid || this.form.controls['phanTram'].invalid"
+          (click)="onSave()">
+          <span class="material-icons text-light">save</span>
+          <p class="m-0 px-1">Lưu</p>
+        </button>
+
+        <button type="button" class="btn btn-danger flex space">
+          <span class="material-icons text-light">close</span>
+          <p class="m-0 px-1">Hủy bỏ</p>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,8 @@
+<div class="step__controller--template">
+  <input type="range" class="timeline" id="timeline" min="0" max="100" [value]="(stepValue-1)*step" [step]="step" disabled>
+  <div *ngFor="let step of steps">
+    <span class="step-thumb"
+      [ngClass]="[stepValue >= step.value && isWebview ? 'webview': '', stepValue >= step.value ? 'active' : '']">{{ step.value }}</span>
+    <p class="step-label">{{ step.label | translate }}</p>
+  </div>
+</div>

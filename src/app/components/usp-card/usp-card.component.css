@@ -1,0 +1,35 @@
+.usp-card-template {
+  max-width: 170px;
+  display: flex;
+  flex-direction: row;
+}
+
+.material-icons {
+  padding: 5px;
+  font-size: var(--fs-18);
+  color: var(--purplish-color);
+  border-radius: 50%;
+  border: 1px solid transparent;
+  cursor: default;
+}
+
+.usp-card__label {
+  margin-left: 8px;
+  font-size: 13px;
+  font-weight: var(--fw-500);
+}
+
+.purple {
+  color: var(--purplish-color);
+  border-color: var(--purplish-color);
+}
+
+.green{
+  color: var(--bs-green);
+  border-color: var(--bs-green);
+}
+
+.orange {
+  color: var(--orangish-color);
+  border-color: var(--orangish-color);
+}

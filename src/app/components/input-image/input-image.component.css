@@ -1,0 +1,82 @@
+.uploaded-file,
+.input-file {
+  margin-top: 13px;
+  width: 150px;
+  height: 120px;
+  position: relative;
+}
+
+.input-label {
+  padding: 24px 0;
+  border-radius: 8px;
+  border: 1px dashed var(--finlife-color);
+  background-color: var(--chill-blue);
+  text-align: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  cursor: pointer;
+}
+
+.input-label span {
+  color: var(--finlife-color);
+}
+
+.input-file input[type="file"] {
+  display: none;
+}
+
+.material-icons {
+  font-size: 1.5rem;
+  pointer-events: none;
+}
+
+.input-span {
+  font-size: var(--fs-12);
+  position: relative;
+  top: -3px;
+}
+
+.uploaded-file>img {
+  width: 150px;
+  height: 110px;
+  object-fit: cover;
+  position: absolute;
+  border-radius: 5px;
+}
+
+.uploaded-file>img:first-child {
+  top: 0;
+  right: 10px;
+  border: 1px solid var(--finlife-color);
+  z-index: 2;
+}
+
+.uploaded-file>img:last-child {
+  top: 10px;
+  right: 0px;
+  border: 1px solid var(--finlife-color);
+  z-index: 1;
+  box-shadow: -5px -3px 20px 0px rgba(0,0,0,0.75);
+  -webkit-box-shadow: -5px -3px 20px 0px rgb(0 0 0 / 75%);
+  -moz-box-shadow: -5px -3px 20px 0px rgba(0,0,0,0.75);
+}
+
+
+/*Iphone(480 x 640)*/
+@media screen and (min-width: 320px) {}
+
+/*Tablet nhỏ(480 x 640)*/
+@media screen and (min-width: 480px) {}
+
+/*Ipad dọc(768 x 1024)*/
+@media screen and (min-width: 768px) {}
+
+/*Ipad ngang(1024 x 768)*/
+@media screen and (min-width: 1024px) {}
+
+/* Màn hình desktop(1024 x 1280) */
+@media screen and (min-width: 1280px) {}

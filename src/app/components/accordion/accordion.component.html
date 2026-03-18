@@ -1,0 +1,9 @@
+<details class="accord">
+  <summary>{{summary}}</summary>
+  <div class="content" (click)="collapse()">
+    <div *ngFor="let item of content">
+      <span class="material-icons">done</span>
+      <span>{{item}}</span>
+    </div>
+  </div>
+</details>

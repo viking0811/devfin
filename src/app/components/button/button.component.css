@@ -1,0 +1,96 @@
+.button-template__button{
+  display: block;
+  background-color: transparent;
+  font-weight: var(--bs-body-font-weight-2);
+  border: none;
+}
+.button-template__label{
+  margin-left: 8px;
+  position: relative;
+  top: -6px;
+}
+.border{
+  padding: 8px 12px;
+  color: var(--blue-color);
+  border: 1px solid var(--blue-color);
+  border-radius: var(--bs-border-radius-lg);
+}
+.fill{
+  display: table;
+  border-radius: 10px;
+  margin: auto;
+  width: 80%;
+  height: 55px;
+  color: var(--bs-white);
+  font-size: var(--fs-16);
+  background-color: var(--blue-color);
+}
+.basic{
+  margin: auto;
+  display: block;
+  color: var(--blue-color);
+  font-size: var(--fs-16);
+}
+.light{
+  margin: auto;
+  width: 70%;
+  height: 54px;
+  color: var(--blue-color);
+  font-size: var(--fs-16);
+  background-color: var(--light-blue);
+  border-radius: var(--bs-border-radius-xl);
+}
+.close span{
+  padding-top: 2px;
+  width: 20px;
+  height: 20px;
+  background-color: var(--bs-gray-100);
+  color: var(--bs-gray-600);
+  border-radius: 50%;
+  position: relative;
+  top: 8px;
+  font-size: var(--fs-16);
+  font-weight: var(--fw-600);
+}
+.long{
+  display: table;
+  border-radius: 10px;
+  margin: auto;
+  width: 90%;
+  height: 40px;
+  color: var(--bs-white);
+  font-size: var(--fs-16);
+  background-color: var(--blue-color);
+}
+.fat{
+  width: 600px;
+  border-radius: 8px;
+  box-shadow: 0 3px 24px 0rgba(0,0,0,.1);
+  background-color: #fff;
+  margin: -35px auto 35px auto;
+  background-color: #0065ff;
+  color: #fff;
+  border-radius: 6px;
+  font-weight: 400;
+}
+
+/*Iphone(480 x 640)*/
+@media screen and (min-width: 320px){
+
+}
+/*Tablet nhỏ(480 x 640)*/
+@media screen and (min-width: 480px){
+
+}
+/*Ipad dọc(768 x 1024)*/
+@media screen and (min-width: 768px){
+
+}
+/*Ipad ngang(1024 x 768)*/
+@media screen and (min-width: 1024px){
+
+}
+/* Màn hình desktop(1024 x 1280) */
+@media screen and (min-width: 1280px) {
+
+}

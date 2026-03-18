@@ -1,0 +1,147 @@
+@import url(../../components/input/input.component.css);
+@import url(../../components/input-image/input-image.component.css);
+@import url(../../modules/payment/payment.component.css);
+
+.car-payment form .step {
+  padding: 0 16px 64px 16px;
+  display: block;
+  /* min-height: 36rem; */
+}
+
+.car-payment form .form-grid .text-field {
+  width: 100%;
+}
+
+.check_purpose {
+  margin: 10px 0 10px 0;
+}
+
+.check_purpose input {
+  min-width: 16px;
+  min-height: 16px;
+  margin: 0px 5px 0px 15px;
+}
+
+.car-payment-range h3 {
+  color: var(--finlife-color);
+  font-weight: var(--fw-500);
+}
+
+.typeofcustomer {
+  margin-top: 20px;
+}
+
+.typeofcustomer input {
+  margin-left: 10px;
+}
+
+.typeofcustomer label {
+  margin-left: 5px;
+}
+
+.car-payment form .hidden {
+  display: none;
+}
+
+.car-payment form .checkbox-grid .flex {
+  display: flex;
+  flex-direction: row;
+}
+
+.stepActive {
+  display: block;
+}
+
+/*Iphone(480 x 640)*/
+@media screen and (min-width: 320px) {}
+
+/*Tablet nhỏ(480 x 640)*/
+@media screen and (min-width: 480px) {}
+
+/*Ipad dọc(768 x 1024)*/
+@media screen and (min-width: 768px) {}
+
+/*Ipad ngang(1024 x 768)*/
+@media screen and (min-width: 1024px) {
+  .car-payment .step__controller {
+    display: none;
+  }
+
+  .car-payment {
+    margin: 0;
+    padding-bottom: 0;
+    box-shadow: none;
+  }
+
+  .car-payment form {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .car-payment form .form--left {
+    width: 80%;
+    border-top-left-radius: var(--bs-border-radius-lg);
+    border-top-right-radius: var(--bs-border-radius-lg);
+    box-shadow: 0 -8px 13px -2px rgb(0 0 0 / 24%);
+  }
+
+  .car-payment form .hidden {
+    padding: 0 16px;
+    display: block;
+  }
+
+  .car-payment form .form-group {
+    padding: 0 24px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .car-payment form .form-group .form-child {
+    width: 48%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .car-payment form .form-grid {
+    width: 100%;
+    display: grid;
+    grid: repeat(2, 80px) / auto-flow;
+    grid-template-columns: 1.77fr 1fr;
+    column-gap: 2rem;
+  }
+
+  .car-payment form .form-grid .text-field {
+    width: 100%;
+  }
+
+  .car-payment form .checkbox-grid {
+    margin: auto;
+    width: 90%;
+    display: grid;
+    grid: repeat(5, 18px) / auto-flow;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 20px;
+  }
+
+  .car-payment form .step {
+    padding: 0 16px;
+    display: block;
+    min-height: unset;
+  }
+
+  .car-payment form .full {
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 46% 50%;
+    column-gap: 4%;
+  }
+
+  .car-payment form .full .text-field {
+    width: 100%;
+  }
+}
+
+/* Màn hình desktop(1024 x 1280) */
+@media screen and (min-width: 1280px) {}

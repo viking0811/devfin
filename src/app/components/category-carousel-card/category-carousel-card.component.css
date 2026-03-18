@@ -1,0 +1,58 @@
+.category-carousel-card{
+  margin: 0 8px 18px 8px;
+  padding: 16px;
+  height: 180px;
+  background: #7080fa url(../../../assets/images/home-v1/health-insurance-bg.png) right -1px top no-repeat;
+  background-size: 48%;
+  border-radius: var(--bs-border-radius-xl);
+}
+.category-carousel-card img{
+  object-fit: contain;
+}
+.category-carousel-card span,
+.category-carousel-card p{
+  color: var(--bs-white);
+}
+.category__upper{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.category__icon{
+  width: 35px;
+  height: 35px;
+}
+.category__name{
+  font-size: var(--fs-12);
+}
+.category__logo{
+  height: 60px;
+}
+.category__slogan{
+  padding: 16px 0;
+  width: 100%;
+  font-size: var(--fs-20);
+  font-weight: var(--fw-500);
+}
+
+
+/*Iphone(480 x 640)*/
+@media screen and (min-width: 320px){
+
+}
+/*Tablet nhỏ(480 x 640)*/
+@media screen and (min-width: 480px){
+
+}
+/*Ipad dọc(768 x 1024)*/
+@media screen and (min-width: 768px){
+
+}
+/*Ipad ngang(1024 x 768)*/
+@media screen and (min-width: 1024px){
+
+}
+/* Màn hình desktop(1024 x 1280) */
+@media screen and (min-width: 1280px) {
+
+}

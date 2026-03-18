@@ -1,0 +1,239 @@
+@import url(../../components/input/input.component.css);
+@import url(../../components/input-image/input-image.component.css);
+@import url(../../modules/payment/payment.component.css);
+
+.miccare-payment {
+  margin: 10px !important;
+  min-height: 640px;
+}
+
+.miccare-payment form .step {
+  padding: 0 16px 64px 16px;
+  display: block;
+  /* min-height: 36rem; */
+}
+
+.miccare-payment form .step__note {
+  padding: 16px 16px 16px 0;
+  font-size: var(--fs-16);
+  font-weight: var(--fw-500);
+}
+
+.miccare-payment form .date-info {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.miccare-payment form .date-info .text-field {
+  width: 49%;
+}
+
+.miccare-payment form textarea {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  width: 98%;
+  height: 54px;
+}
+
+.miccare-payment form .hidden {
+  display: none;
+}
+
+.stepActive {
+  display: block;
+}
+
+.miccare-payment form .full {
+  width: 100%;
+}
+
+.miccare-payment form .full .text-field {
+  width: 100%;
+}
+
+.miccare-payment form .miccare__decs {
+  margin: 0 24px;
+  color: var(--finlife-color);
+  font-weight: var(--fw-500);
+}
+
+/* Table form CSS */
+#table-form {
+  padding: 0px 16px 54px 16px;
+}
+
+.miccare-payment form table {
+  width: 100%;
+  border: 1px solid var(--finlife-color);
+}
+
+.miccare-payment form table .table__cate {
+  text-align: center;
+  color: var(--bs-gray-800);
+  font-weight: var(--fw-500);
+}
+
+.miccare-payment form table th {
+  padding: 3px 2px;
+  text-align: center;
+  color: var(--finlife-color);
+  font-size: var(--fs-16);
+  font-weight: var(--fw-500);
+  text-transform: uppercase;
+  border: 1px solid var(--finlife-color);
+}
+
+.miccare-payment form table td {
+  text-align: center;
+  padding: 6px;
+  border: 1px solid var(--finlife-color);
+}
+
+.miccare-payment form table td.tablerow {
+  text-align: start;
+  padding: 6px 16px;
+}
+
+.form__switcher {
+  margin-bottom: -6px;
+  width: 72.8%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  background-color: var(--bs-white);
+  border-top-left-radius: var(--bs-border-radius-lg);
+  border-top-right-radius: var(--bs-border-radius-lg);
+  transition: all 1s ease-out;
+  cursor: pointer;
+}
+
+.switcher__btn {
+  padding: 8px 8.3rem 14px 8.3rem;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--finlife-color);
+  font-weight: var(--fw-500);
+  background-color: var(--bs-white);
+  border-top-left-radius: var(--bs-border-radius-lg);
+  border-top-right-radius: var(--bs-border-radius-lg);
+  transition: all 0.5s ease-out;
+}
+
+.switcher__btn--actived {
+  color: var(--bs-white);
+  background: linear-gradient(to bottom, #2b32b2, #27b0ff);
+  transition: all 0.5s ease-out;
+}
+
+.baby {
+  margin-top: 12px;
+}
+
+.parent-contract--hidden {
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.2s ease;
+  ;
+}
+
+
+/*Iphone(480 x 640)*/
+@media screen and (min-width: 320px) {}
+
+/*Tablet nhỏ(480 x 640)*/
+@media screen and (min-width: 480px) {}
+
+/*Ipad dọc(768 x 1024)*/
+@media screen and (min-width: 768px) {}
+
+/*Ipad ngang(1024 x 768)*/
+@media screen and (min-width: 1024px) {
+  .miccare-payment .step__controller {
+    display: none;
+  }
+
+  .miccare-payment {
+    margin: 0;
+    padding-bottom: 0;
+    box-shadow: none;
+  }
+
+  .miccare-payment form {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .miccare-payment form #last-step {
+    margin-top: -36px;
+  }
+
+  .miccare-payment form .form--left {
+    width: 80%;
+    border-top-left-radius: var(--bs-border-radius-lg);
+    border-top-right-radius: var(--bs-border-radius-lg);
+    box-shadow: 0 -8px 13px -2px rgb(0 0 0 / 24%);
+  }
+
+  .miccare-payment form .hidden {
+    padding: 0 16px;
+    display: block;
+  }
+
+  .miccare-payment form .form-group {
+    padding: 0 24px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .miccare-payment form .date-info {
+    width: 48%;
+  }
+
+  .miccare-payment form textarea {
+    margin: auto;
+    display: block;
+    height: 86px;
+  }
+
+  .miccare-payment form .step {
+    padding: 0 16px;
+    display: block;
+    min-height: unset;
+  }
+
+  #table-form {
+    padding: 0px 24px;
+  }
+
+  .miccare-payment form table th.input-col {
+    width: 20%;
+  }
+
+  .miccare-payment form .full {
+    padding: 0 16px;
+    width: 100%;
+  }
+
+  .miccare-payment form .miccare__dkbs {
+    margin: 0 24px;
+  }
+
+  .miccare-payment form .miccare__dkbs-item {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .miccare-payment form .miccare__dkbs-item .text-field>span {
+    color: var(--bs-gray-700);
+    font-weight: 600;
+    text-align: end;
+  }
+}
+
+/* Màn hình desktop(1024 x 1280) */
+@media screen and (min-width: 1280px) {}

@@ -1,0 +1,151 @@
+@import url(../../components/input/input.component.css);
+@import url(../../components/input-image/input-image.component.css);
+@import url(../../modules/payment/payment.component.css);
+
+.uic-payment form .fee-info {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.uic-payment form .fee-info .text-field {
+  width: 49%;
+}
+
+.dynamic-template,
+.uic-payment form .hidden {
+  display: none;
+}
+
+.stepActive {
+  display: block;
+}
+
+.uic-payment form .full {
+  padding: 0 24px;
+  width: 100%;
+}
+
+.dynamic-box,
+.uic-payment form .full-child,
+.uic-payment form .form-grid .text-field,
+.uic-payment form .full .text-field {
+  width: 100%;
+}
+
+.dynamic-template>h5 {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--finlife-color);
+}
+
+.dynamic-template span.material-icons {
+  margin-top: -2px;
+  margin-right: 8px;
+  font-size: 22px;
+  color: var(--bs-teal);
+}
+
+/*Iphone(480 x 640)*/
+@media screen and (min-width: 320px) {}
+
+/*Tablet nhỏ(480 x 640)*/
+@media screen and (min-width: 480px) {}
+
+/*Ipad dọc(768 x 1024)*/
+@media screen and (min-width: 768px) {}
+
+/*Ipad ngang(1024 x 768)*/
+@media screen and (min-width: 1024px) {
+  .uic-payment .step__controller {
+    display: none;
+  }
+
+  .uic-payment {
+    margin: 0;
+    padding-bottom: 0;
+    box-shadow: none;
+  }
+
+  .uic-payment form {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .uic-payment form .form--left {
+    width: 80%;
+    border-top-left-radius: var(--bs-border-radius-lg);
+    border-top-right-radius: var(--bs-border-radius-lg);
+    box-shadow: 0 -8px 13px -2px rgb(0 0 0 / 24%);
+  }
+
+  .uic-payment form .hidden {
+    padding: 0 16px;
+    display: block;
+  }
+
+  .uic-payment form .form-group {
+    padding: 0 24px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .uic-payment form .form-child {
+    display: grid;
+    width: 44%;
+    grid-template-columns: 30% 70%;
+    column-gap: 4%;
+  }
+
+  .uic-payment form .form-child--full {
+    width: 46%;
+  }
+
+  .uic-payment form .form-grid {
+    width: 100%;
+    display: grid;
+    grid: repeat(2, 80px) / auto-flow;
+    grid-template-columns: 1.77fr 1fr;
+    column-gap: 2rem;
+  }
+
+  .dynamic-box .text-field,
+  .uic-payment form .form-child .text-field,
+  .uic-payment form .form-grid .text-field {
+    width: 100%;
+  }
+
+  .dynamic-box,
+  .uic-payment form .fee-info {
+    width: 48%;
+  }
+
+  .uic-payment form .step {
+    padding: 0 16px;
+    display: block;
+    min-height: unset;
+  }
+
+  .uic-payment #step_2 .form-group>.text-field:last-child {
+    width: 50%;
+  }
+
+  .dynamic-box {
+    padding-left: 24px;
+  }
+
+  .dynamic-template {
+    margin: 12px 24px 0 0;
+    padding: 15px 15px 0 15px;
+    width: 45%;
+    height: 263px;
+    display: block;
+    border: solid 1px #d8d8d8;
+    border-radius: 4px;
+  }
+}
+
+/* Màn hình desktop(1024 x 1280) */
+@media screen and (min-width: 1280px) {}
